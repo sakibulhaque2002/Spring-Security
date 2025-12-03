@@ -10,30 +10,22 @@ public class ApiController {
 
     @GetMapping("/profile")
     public ResponseEntity<String> profile(Principal p) {
-        return ResponseEntity.ok(
-                "Profile accessed by: " + (p == null ? "anonymous" : p.getName())
-        );
+        return ResponseEntity.ok("Profile accessed by: " + (p == null ? "anonymous" : p.getName()));
     }
 
     @GetMapping("/orders")
     public ResponseEntity<String> orders(Principal p) {
-        return ResponseEntity.ok(
-                "Orders accessed by: " + (p == null ? "anonymous" : p.getName())
-        );
+        return ResponseEntity.ok("Orders accessed by: " + (p == null ? "anonymous" : p.getName()));
     }
 
     @GetMapping("/reports")
     public ResponseEntity<String> reports(Principal p) {
-        return ResponseEntity.ok(
-                "Reports accessed by: " + (p == null ? "anonymous" : p.getName())
-        );
+        return ResponseEntity.ok("Reports accessed by: " + (p == null ? "anonymous" : p.getName()));
     }
 
     @GetMapping("/admin")
     public ResponseEntity<String> admin(Principal p) {
-        return ResponseEntity.ok(
-                "Admin accessed by: " + (p == null ? "anonymous" : p.getName())
-        );
+        return ResponseEntity.ok("Admin accessed by: " + (p == null ? "anonymous" : p.getName()));
     }
 
     @GetMapping("/public")
